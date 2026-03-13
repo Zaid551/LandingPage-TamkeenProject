@@ -1,0 +1,660 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">  
+  <link href="https://fonts.googleapis.com/css2?family=Kumbh+Sans:wght,YOPQ@100..900,300&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css"/>
+  <link rel="stylesheet" href="https://unicons.iconscout.com/release/v4.0.0/css/line.css"/>
+  <link rel="stylesheet" href="https://unicons.iconscout.com/release/v4.0.0/css/solid.css"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <title>Home Page - Desktop</title>
+</head>
+<body>
+  <header id="header" class="pt-2 border-bottom border-secondary border-opacity-25">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-12">
+          <div class="link-top text-center py-2">
+            <a href="#">Subscribe to our Newsletter For New & latest Blogs and Resources
+              <i class="uil uil-arrow-up-right"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <nav class="navbar navbar-expand-lg pt-2 border border-end-0 border-start-0 border-secondary border-opacity-25 ">
+      <div class="container">
+        <a class="navbar-brand fw-bold" href="#"><img src="assets/imgs/logo.png" alt="Logo" class="me-3">Future Tech</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNavbar" aria-controls="offcanvasNavbar" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasNavbar" aria-labelledby="offcanvasNavbarLabel">
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title fw-bold text-white" id="offcanvasNavbarLabel">Menu</h5>
+            <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+          </div>
+          <div class="offcanvas-body">
+            <ul class="navbar-nav justify-content-center align-items-center flex-grow-1 pe-3">
+              <li class="nav-item">
+                <a class="nav-link active" href="#">Home</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#">News</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#">Podcasts</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#">Resources</a>
+              </li>
+            </ul>
+            <div class="icons d-flex justify-content-center align-items-center">
+              <a href="index-ar.html" class="btn fs-5">AR</a>
+              <button type="button" class="btn sun rounded-circle me-3" id="lightMode">
+                <i class="uil uil-sun fs-2"></i>
+              </button>
+              <button type="button" class="btn btn-contact">
+                <a href="contact.html" target="_blank" rel="noopener noreferrer">
+                  Contact Us
+                </a>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </nav>    
+    <div class="container">
+      <div class="row justify-content-between border-bottom border-secondary border-opacity-25">
+        <div class="col-lg-7 hero-left">
+          <div class="hero-text py-5">
+            <span class="fs-6 pb-5">Your Journey to Tomorrow Begins Here</span>
+            <h1 class="display-4">Explore the Frontiers of<br/> Artificial Intelligence</h1>
+            <p class="my-5 small">Welcome to the epicenter of AI innovation. FutureTech AI News is your passport to a world where machines think, learn, and reshape the future. Join us on this visionary expedition into the heart of AI.</p>
+          </div>
+          <ul class="d-flex flex-wrap justify-content-between mt-5 border-top border-secondary border-opacity-25">
+            <li class="fs-3 fw-semibold px-3 pt-4 border-end border-secondary border-opacity-25">300<span>+</span>
+                <p>Resources available</p>
+            </li>
+            <li class="fs-3 fw-semibold px-3 pt-4 border-end border-secondary border-opacity-25">12K<span>+</span>
+              <p>Total Downloads</p>
+            </li>
+            <li class="fs-3 fw-semibold px-3 pt-4 ">10K<span>+</span>
+              <p>Active Users</p>
+            </li>
+          </ul>
+        </div>
+        <div class="col-lg-5">
+          <div class="hero-right d-flex flex-column justify-content-end border-start border-secondary border-opacity-25">
+            <img src="assets/imgs/AbstractDesign.png" alt="">
+            <div class="right-text p-5">
+              <ul class="d-flex my-5">
+                <li><img src="assets/imgs/Image.png" alt="person1"></li>
+                <li><img src="assets/imgs/Image(1).png" alt="person2"></li>
+                <li><img src="assets/imgs/Image(2).png" alt="person3"></li>
+                <li><img src="assets/imgs/Image(3).png" alt="person4"></li>
+              </ul>
+              <h2>Explore 1000+ resources</h2>
+              <p class="my-3">Over 1,000 articles on emerging tech trends and breakthroughs.</p>
+              <a href="#" class="btn">Explore Resources <i class="uil uil-arrow-up-right"></i> </a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="row hero-bottom justify-content-between">
+        <div class="col-lg-4 col-md-6 border-end border-secondary border-opacity-25">
+          <div class="stat-card">
+            <img src="assets/imgs/Icon.png" alt="icon1">
+            <div class="d-flex justify-content-between my-3">
+              <div>
+                <h5>Latest News Updates</h5>
+                <span>Stay Current</span>
+              </div>
+              <a href="#" class="btn"><i class="uil uil-arrow-up-right"></i></a>
+            </div>
+            <p>Over 1,000 articles published monthly</p>
+          </div>
+        </div>
+        <div class="col-lg-4 col-md-6 border-end border-secondary border-opacity-25">
+          <div class="stat-card">
+            <img src="assets/imgs/Icon(1).png" alt="icon2">
+            <div class="d-flex justify-content-between my-3">
+              <div>
+                <h5>Expert Contributors</h5>
+                <span>Trusted Insights</span>
+              </div>
+              <a href="#" class="btn"><i class="uil uil-arrow-up-right"></i></a>
+            </div>             
+            <p>50+ renowned AI experts on our team</p>
+          </div>
+        </div>
+        <div class="col-lg-4 col-md-6">
+          <div class="stat-card ">
+            <img src="assets/imgs/Icon(2).png" alt="icon3">
+            <div class="d-flex justify-content-between my-3">
+              <div>
+                <h5>Global Readership</h5>
+                <span>Worldwide Impact</span>
+              </div>
+              <a href="#" class="btn"><i class="uil uil-arrow-up-right"></i></a>
+            </div>             
+            <p>2 million monthly readers</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+  <main>
+    <section class="section1 py-5 border-bottom border-secondary border-opacity-25">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-12 section1-title">
+            <span class="badge p-2">Unlock the Power of</span>
+            <h2 class="py-3">FutureTech Features</h2>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="section2 border-bottom border-secondary border-opacity-25">
+      <div class="container">
+        <div class="row  border-bottom border-secondary border-opacity-25">
+          <div class="col-lg-5 pt-5 pe-4">
+            <div class="left">
+              <img class="my-4" src="assets/imgs/Icon(3).png" alt="icon3">
+              <h3>Future Technology Blog</h3>
+              <p class="small">Stay informed with our blog section dedicated to future technology.</p>
+            </div>
+          </div>
+          <div class="col-lg-7 py-5 border-start border-secondary border-opacity-25">
+            <div class="right row justify-content-evenly">
+              <div class="card col-md-5 my-2">
+                <div class="card-body">
+                  <h5>Quantity</h5>
+                  <p>Over 1,000 articles on emerging tech trends and breakthroughs.</p>
+                </div>
+              </div>
+              <div class="card col-md-5 my-2">
+                <div class="card-body">
+                  <h5>Variety</h5>
+                  <p>Articles cover fields like AI, robotics, biotechnology, and more.</p>
+                </div>
+              </div>
+              <div class="card col-md-5 my-3">
+                <div class="card-body">
+                  <h5>Frequency</h5>
+                  <p>Fresh content added daily to keep you up to date.</p>
+                </div>
+              </div>
+              <div class="card col-md-5 my-3">
+                <div class="card-body">
+                  <h5>Authoritative</h5>
+                  <p>Written by our team of tech experts and industry professionals.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="row">
+          <div class="col-lg-5 pt-5 pe-4">
+            <div class="left">
+              <img class="my-4" src="assets/imgs/Icon(4).png" alt="icon3">
+              <h3>Research Insights Blogs</h3>
+              <p class="small">Dive deep into future technology concepts with our research section.</p>
+            </div>
+          </div>
+          <div class="col-lg-7 py-5 border-start border-secondary border-opacity-25">
+            <div class="right row justify-content-evenly">
+              <div class="card col-md-5 my-2">
+                <div class="card-body">
+                  <h5>Depth</h5>
+                  <p>500+ research articles for in-depth understanding.</p>
+                </div>
+              </div>
+              <div class="card col-md-5 my-2">
+                <div class="card-body">
+                  <h5>Graphics</h5>
+                  <p>Visual aids and infographics to enhance comprehension.</p>
+                </div>
+              </div>
+              <div class="card col-md-5 my-3">
+                <div class="card-body">
+                  <h5>Trends</h5>
+                  <p>Explore emerging trends in future technology research.</p>
+                </div>
+              </div>
+              <div class="card col-md-5 my-3">
+                <div class="card-body">
+                  <h5>Contributors</h5>
+                  <p>Contributions from tech researchers and academics.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="section3 p-5 border-bottom border-secondary border-opacity-25">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-6 section1-title">
+            <span class="badge p-2">Your Gateway to In-Depth Information</span>
+            <h2 class="my-3">Unlock Valuable Knowledge with FutureTech's Resources</h2>
+          </div>
+          <div class="col-lg-4 d-flex justify-content-end align-items-center">
+            <a href="#" class="btn">View All Resources <i class="uil uil-arrow-up-right"></i> </a>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="section4 border-bottom border-secondary border-opacity-25"> 
+      <div class="container">
+        <div class="row border-bottom border-secondary border-opacity-25">
+          <div class="col-lg-5 pt-5 border-end border-secondary border-opacity-25">
+            <div class="left">
+              <img src="assets/imgs/Icon(5).png" alt="icon5" class="my-3">
+              <h3>Ebooks</h3>
+              <p class="my-3">Explore our collection of ebooks covering a wide spectrum<br/> of future technology topics.</p>
+              <div class="my-3 me-5">
+                <a href="#" class="btn w-100">Download Ebooks Now <i class="uil uil-arrow-up-right"></i> </a>
+              </div>
+              <div class="section4-bottom-left w-75 py-4">
+                <div class=" d-flex align-items-center justify-content-between px-4">
+                  <div class="d-flex flex-column align-items-center">
+                    <p>Downloaded By</p>
+                    <h5 class="text-white">10k + Users</h5>
+                  </div>
+                  <ul class="d-flex my-2">
+                    <li><img src="assets/imgs/Image.png" alt="person1"></li>
+                    <li><img src="assets/imgs/Image(1).png" alt="person2"></li>
+                    <li><img src="assets/imgs/Image(2).png" alt="person3"></li>
+                    <li><img src="assets/imgs/Image(3).png" alt="person4"></li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-7 py-5 px-5">
+            <div class="right row">
+              <div>
+                <div class="col-lg-12 d-flex justify-content-center align-items-center ">
+                  <div class="row mt-2">
+                    <div class="col-md-4">
+                      <h4>Variety of Topics</h4>
+                    </div>
+                    <div class="col-md-8">
+                      <p class="small">Topics include AI in education (25%), renewable energy (20%), healthcare (15%), space exploration (25%), and biotechnology (15%).</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-lg-12 col-md-5 my-2">
+                <div>
+                  <img src="assets/imgs/Image(5).png" alt="">
+                </div>
+              </div>
+              <div class="col-lg-12">
+                <div class="row d-flex justify-content-between align-items-center">
+                  <div class="custom-card col-lg-3 p-3  my-2">
+                    <div class="card-body ps-2 pt-3">
+                      <h5 class="small">Total Ebooks</h5>
+                      <p>Over 100 ebooks</p>
+                    </div>
+                  </div>
+                  <div class="custom-card col-lg-8 p-3  my-2 d-flex justify-content-between align-items-center">
+                    <div class="card-body ps-2 pt-3 d-flex flex-column">
+                      <h5 class="small">Download Formats</h5>
+                      <p>PDF format for access.</p>
+                    </div>
+                    <div>
+                      <a href="#" class="btn">Preview <i class="uil uil-eye"></i></a>
+                    </div>
+                  </div>
+                  <div class="custom-card col-lg-12 p-3  my-2 ">
+                    <div class="card-body ps-2">
+                      <h5 class="small pt-3">Average Author Expertise</h5>
+                      <p>Ebooks are authored by renowned experts with an average of 15 years of experience</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="row">
+          <div class="col-lg-5 border-end border-secondary border-opacity-25">
+            <div class="left">
+              <img src="assets/imgs/Icon(6).png" alt="icon6" class="my-3">
+              <h3>Whitepapers</h3>
+              <p class="my-3">Dive into comprehensive reports and analyses with our collection of whitepapers.</p>
+              <div class="my-3 me-5">
+                <a href="#" class="btn w-100">Download Whitepapers Now <i class="uil uil-arrow-up-right"></i> </a>
+              </div>
+              <div class="section4-bottom-left w-75 py-4">
+                <div class=" d-flex align-items-center justify-content-between px-4">
+                  <div class="d-flex flex-column align-items-center">
+                    <p>Downloaded By</p>
+                    <h5 class="text-white">10k + Users</h5>
+                  </div>
+                  <ul class="d-flex my-2">
+                    <li><img src="assets/imgs/Image.png" alt="person1"></li>
+                    <li><img src="assets/imgs/Image(1).png" alt="person2"></li>
+                    <li><img src="assets/imgs/Image(2).png" alt="person3"></li>
+                    <li><img src="assets/imgs/Image(3).png" alt="person4"></li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-7 py-5 px-5">
+            <div class="right row">
+              <div>
+                <div class="col-lg-12 d-flex justify-content-center align-items-center ">
+                  <div class="row mt-2">
+                    <div class="col-md-4 ">
+                      <h4>Topics Coverage</h4>
+                    </div>
+                    <div class="col-md-8">
+                      <p class="small">Whitepapers cover quantum computing (20%), AI ethics (15%), space mining prospects (20%), AI in healthcare (15%), and renewable energy strategies (30%).</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-lg-12 col-md-5 my-2">
+                <div>
+                  <img src="assets/imgs/Image(6).png" alt="image6">
+                </div>
+              </div>
+              <div class="col-lg-12">
+                <div class="row justify-content-between">
+                  <div class="custom-card col-lg-4 col-md-5 my-2">
+                    <div class="card-body ps-2 pt-3">
+                      <h5 class="small">Total Whitepapers</h5>
+                      <p>Over 50 Whitepapers</p>
+                    </div>
+                  </div>
+                  <div class="custom-card col-lg-7 col-md-5 my-2 d-flex justify-content-between align-items-center">
+                    <div class="card-body ps-2 pt-3 d-flex flex-column">
+                      <h5 class="small">Download Formats</h5>
+                      <p>PDF format for access.</p>
+                    </div>
+                    <div>
+                      <a href="#" class="btn">Preview <i class="uil uil-eye"></i></a>
+                    </div>
+                  </div>
+                  <div class="custom-card col-lg-12 col-md-5 my-2">
+                    <div class="card-body ps-2 pt-3">
+                      <h5 class="small">Average Author Expertise</h5>
+                      <p>Whitepapers are authored by subject matter experts with an average of 20 years of experience.</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="section5 p-5 border-bottom border-secondary border-opacity-25">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-6 section1-title">
+            <span class="badge p-2">What Our Readers Say</span>
+            <h2 class="my-3">Real Words from Real Readers</h2>
+          </div>
+          <div class="col-lg-4 d-flex justify-content-end align-items-center">
+            <a href="#" class="btn">View All Testimonials <i class="uil uil-arrow-up-right"></i> </a>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="section6 border-bottom border-secondary border-opacity-25">
+      <div class="container">
+        <div class="row border-bottom border-secondary border-opacity-25">
+          <div class="col-lg-12">
+            <div class="row g-4">
+              <div class="col-12 col-md-4 border-end border-secondary border-opacity-25 py-5">
+                <div class="card-profile-head d-flex align-items-center justify-content-center">
+                  <img src="assets/imgs/Profile.png" alt="profile1" class=" me-3">
+                  <div class="profile-text">
+                    <h6 class="fw-bold mb-1">Sarah Thompson</h6>
+                    <p class="small mb-0">San Francisco, USA</p>
+                  </div>
+                </div>
+                <div class="card-profile-body d-flex align-items-center text-center p-4 mt-4">
+                  <p class=" mb-0">The ebooks on AI in education have been a game-changer for my research. They provide in-depth insights and case studies that are invaluable for staying updated.</p>
+                  <ul class="stars d-flex">
+                  <li><i class="fas fa-star"></i></li>
+                  <li><i class="fas fa-star"></i></li>
+                  <li><i class="fas fa-star"></i></li>
+                  <li><i class="fas fa-star"></i></li>
+                  <li><i class="fas fa-star"></i></li>
+                  </ul>
+                </div>
+              </div>
+              <div class="col-12 col-md-4 border-end border-secondary border-opacity-25 py-5">
+                <div class="card-profile-head d-flex align-items-center justify-content-center">
+                  <img src="assets/imgs/Profile(1).png" alt="profile2" class=" me-3">
+                  <div class="profile-text">
+                    <h6 class="fw-bold mb-1">Raj Patel</h6>
+                    <p class="small mb-0">Mumbai, India</p>
+                  </div>
+                </div>
+                <div class="card-profile-body d-flex align-items-center text-center p-4 mt-4">
+                  <p class=" mb-0">The whitepapers on renewable energy strategies have greatly influenced my work. They offer detailed data and analysis, helping me make informed decisions.</p>
+                  <ul class="stars d-flex">
+                  <li><i class="fas fa-star"></i></li>
+                  <li><i class="fas fa-star"></i></li>
+                  <li><i class="fas fa-star"></i></li>
+                  <li><i class="fas fa-star"></i></li>
+                  <li><i class="fas fa-star"></i></li>
+                  </ul>
+                </div>
+              </div>
+              <div class="col-12 col-md-4 py-5">
+                <div class="card-profile-head d-flex align-items-center justify-content-center">
+                  <img src="assets/imgs/Profile(2).png" alt="profile3" class=" me-3">
+                  <div class="profile-text">
+                    <h6 class="fw-bold mb-1">Emily Adams</h6>
+                    <p class="small mb-0">London, UK</p>
+                  </div>
+                </div>
+                <div class="card-profile-body d-flex align-items-center text-center p-4 mt-4">
+                  <p class=" mb-0">The AI in healthcare reports have been an essential resource for our hospital. They highlight the latest innovations and best practices, improving patient care.</p>
+                  <ul class="stars d-flex">
+                  <li><i class="fas fa-star"></i></li>
+                  <li><i class="fas fa-star"></i></li>
+                  <li><i class="fas fa-star"></i></li>
+                  <li><i class="fas fa-star"></i></li>
+                  <li><i class="fas fa-star"></i></li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="row">
+          <div class="col-lg-12">
+            <div class="row g-4">
+              <div class="col-12 col-md-4 border-end border-secondary border-opacity-25 py-5">
+                <div class="card-profile-head d-flex align-items-center justify-content-center">
+                  <img src="assets/imgs/Profile(5).png" alt="profile4" class=" me-3">
+                  <div class="profile-text">
+                    <h6 class="fw-bold mb-1">Alan Jackson</h6>
+                    <p class="small mb-0">Houston, USA</p>
+                  </div>
+                </div>
+                <div class="card-profile-body d-flex align-items-center text-center p-4 mt-4">
+                  <p class=" mb-0">The reports on space mining prospects have fueled my passion for space exploration. They provide a comprehensive view of what lies beyond Earth.</p>
+                  <ul class="stars d-flex">
+                  <li><i class="fas fa-star"></i></li>
+                  <li><i class="fas fa-star"></i></li>
+                  <li><i class="fas fa-star"></i></li>
+                  <li><i class="fas fa-star"></i></li>
+                  <li><i class="fas fa-star"></i></li>
+                  </ul>
+                </div>
+              </div>
+              <div class="col-12 col-md-4 border-end border-secondary border-opacity-25 py-5">
+                <div class="card-profile-head d-flex align-items-center justify-content-center">
+                  <img src="assets/imgs/Profile(3).png" alt="profile5" class=" me-3">
+                  <div class="profile-text">
+                    <h6 class="fw-bold mb-1">Jessica Miller</h6>
+                    <p class="small mb-0">Boston, USA</p>
+                  </div>
+                </div>
+                <div class="card-profile-body d-flex align-items-center text-center p-4 mt-4">
+                  <p class=" mb-0">The research papers on genomic breakthroughs have been a goldmine of information. They've shaped the direction of my research in genomics.</p>
+                  <ul class="stars d-flex">
+                  <li><i class="fas fa-star"></i></li>
+                  <li><i class="fas fa-star"></i></li>
+                  <li><i class="fas fa-star"></i></li>
+                  <li><i class="fas fa-star"></i></li>
+                  <li><i class="fas fa-star"></i></li>
+                  </ul>
+                </div>
+              </div>
+              <div class="col-12 col-md-4 py-5">
+                <div class="card-profile-head d-flex align-items-center justify-content-center">
+                  <img src="assets/imgs/Profile(4).png" alt="profile6" class=" me-3">
+                  <div class="profile-text">
+                    <h6 class="fw-bold mb-1">Diego Lopez</h6>
+                    <p class="small mb-0">Barcelona, Spain</p>
+                  </div>
+                </div>
+                <div class="card-profile-body d-flex align-items-center text-center p-4 mt-4">
+                  <p class=" mb-0">The ebooks on renewable energy strategies have given me the insights I needed to pivot our startup toward sustainability.</p>
+                  <ul class="stars d-flex">
+                  <li><i class="fas fa-star"></i></li>
+                  <li><i class="fas fa-star"></i></li>
+                  <li><i class="fas fa-star"></i></li>
+                  <li><i class="fas fa-star"></i></li>
+                  <li><i class="fas fa-star"></i></li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <section class="section7 p-5 border-bottom border-secondary border-opacity-25">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-2">
+            <img src="assets/imgs/logo.png" alt="logo">
+          </div>
+          <div class="col-lg-10 section1-title my-3">
+            <span class="badge p-2">Learn, Connect, and Innovate</span>
+            <h2 class="py-3">Be Part of the Future Tech Revolution</h2>
+            <p>Immerse yourself in the world of future technology. Explore our comprehensive resources, connect with fellow tech enthusiasts, and drive innovation in the industry. Join a dynamic community of forward-thinkers.</p>
+          </div>
+        </div>
+        <div class="row bottom">
+          <div class="col-lg-12">
+            <div class="cards row p-3">
+              <div class="col-12 col-md-6 col-lg-4 mb-3 mb-md-0">
+                <div class="card h-100 pt-2">
+                  <div class="d-flex justify-content-around">
+                    <h5 class="py-3 card-title">Resource Access</h5>
+                    <a href="#" class="btn"><i class="uil uil-arrow-up-right"></i></a>
+                  </div>
+                  <p class="card-body">Visitors can access a wide range of resources, including ebooks, whitepapers, reports.</p>
+                </div>
+              </div>
+              <div class="col-12 col-md-6 col-lg-4 mb-3 mb-md-0">
+                <div class="card h-100 pt-2">
+                  <div class="d-flex justify-content-around ">
+                    <h5 class="py-3 card-title">Community Forum</h5>
+                    <a href="#" class="btn"><i class="uil uil-arrow-up-right"></i></a>
+                  </div>
+                  <p class="card-body">Join our active community forum to discuss industry trends, share insights, and collaborate with peers.</p>
+                </div>
+              </div>
+              <div class="col-12 col-md-6 col-lg-4">
+                <div class="card h-100 pt-2">
+                  <div class="d-flex justify-content-around">
+                    <h5 class="py-3 card-title">Tech Events</h5>
+                    <a href="#" class="btn"><i class="uil uil-arrow-up-right"></i></a>
+                  </div>
+                  <p class="card-body">Stay updated on upcoming tech events, webinars, and conferences to enhance your knowledge.</p>
+                </div>                
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <div class="container pt-5">
+      <div class="row d-flex justify-content-around g-2 border-bottom border-secondary border-opacity-25 pb-5">
+        <ul class="col-lg-2 col-md-2 mt-3 ">
+          <h5 class="pb-3">Home</h5>
+          <li class="py-2"><a href="#">Features</a></li>
+          <li class="py-2"><a href="#">Blogs</a></li>
+          <li class="py-2"><a href="#">Resources <span class="badge badge-secondry">New</span></a></li>
+          <li class="py-2"><a href="#">Testimonials</a></li>
+          <li class="py-2"><a href="#">Contact Us</a></li>
+          <li class="py-2"><a href="#">Newsletter</a></li>
+        </ul>
+        <ul class="col-lg-2 col-md-2 mt-3 ">
+          <h5 class="pb-3">News</h5>
+          <li class="py-2"><a href="#">Trending Stories</a></li>
+          <li class="py-2"><a href="#">Featured Videos</a></li>
+          <li class="py-2"><a href="#">Technology</a></li>
+          <li class="py-2"><a href="#">Health</a></li>
+          <li class="py-2"><a href="#">Politics</a></li>
+          <li class="py-2"><a href="#">Environment</a></li>
+        </ul>
+        <ul class="col-lg-2 col-md-2  mt-3 ">
+          <h5 class="pb-3">Blogs</h5>
+          <li class="py-2"><a href="#">Quantum Computing</a></li>
+          <li class="py-2"><a href="#">AI Ethics</a></li>
+          <li class="py-2"><a href="#">Space Exploration</a></li>
+          <li class="py-2"><a href="#">Biotechnology <span class="badge badge-secondry">New</span></a></li>
+          <li class="py-2"><a href="#">Renewable Energy</a></li>
+          <li class="py-2"><a href="#">Biohacking</a></li>
+        </ul>
+        <ul class="col-lg-2 col-md-2  mt-3 ">
+          <h5 class="pb-3">Podcasts</h5>
+          <li class="py-2"><a href="#">AI Revolution</a></li>
+          <li class="py-2"><a href="#">AI Revolution <span class="badge badge-secondry">New</span></a></li>
+          <li class="py-2"><a href="#">TechTalk AI</a></li>
+          <li class="py-2"><a href="#">AI Conversations</a></li>
+        </ul>
+        <ul class="footer-links col-lg-2 col-md-2  mt-3">
+          <h5 class="pb-3">Resources</h5>
+          <li class="py-2"><a href="#" class="btn">Whitepapers <i class="uil uil-arrow-up-right"></i></a></li>
+          <li class="py-2"><a href="#" class="btn">Ebooks <i class="uil uil-arrow-up-right"></i></a></li>
+          <li class="py-2"><a href="#" class="btn">Reports <i class="uil uil-arrow-up-right"></i></a></li>
+          <li class="py-2"><a href="#" class="btn">Research Papers <i class="uil uil-arrow-up-right"></i> </a></li>
+        </ul>
+      </div>
+      <div class="row pt-3">
+        <div class="col-lg-12">
+          <div class="footer-foot d-flex justify-content-between align-items-start pt-2">
+            <ul class="d-flex justify-content-end gap-3">
+              <li><a href="#">Terms & Conditions</a></li>
+              <li>|</li>
+              <li><a href="#">Privacy Policy</a> </li>
+            </ul>
+            <ul class="social d-flex justify-content-between align-items-center">
+              <li><a href="http://x.com" target="_blank"><i class="uil uil-twitter fs-3 pe-3"></i></a></li>
+              <li><a href="http://facebook.com" target="_blank"><i class="uil uil-facebook-f fs-3 pe-3"></i></a></li>
+              <li><a href="http://instagram.com" target="_blank"><i class = "uil uil-instagram fs-3 pe-3"></i></a></li>
+            </ul>
+            <p class="copy">© 2024 FutureTech. All rights reserved.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

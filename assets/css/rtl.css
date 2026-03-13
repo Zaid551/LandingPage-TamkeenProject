@@ -1,0 +1,16 @@
+body{
+  font-family: 'Cairo', sans-serif;
+}
+.section6 .card-profile-body .stars{
+  transform: translate(50%);
+}
+.hero-right img{
+  transform: scale(-1, 1);
+}
+.section2 .right .accordion-item .accordion-header button{
+  text-align: end;
+}
+.accordion-button::after {
+  margin-right: auto;
+  margin-left: 0;
+}

@@ -1,0 +1,661 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">  
+  <link href="https://fonts.googleapis.com/css2?family=Kumbh+Sans:wght,YOPQ@100..900,300&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@200..1000&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://unicons.iconscout.com/release/v4.0.0/css/line.css"/>
+  <link rel="stylesheet" href="https://unicons.iconscout.com/release/v4.0.0/css/solid.css"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/rtl.css">
+  <title>Home Arabic Page - Desktop</title>
+</head>
+<body>
+  <header class="pt-2 border-bottom border-secondary border-opacity-25">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-12">
+          <div class="link-top text-center py-2">
+            <a href="#">اشترك في النشرة الإخبارية لدينا للحصول على أحدث المدونات والموارد
+              <i class="uil uil-arrow-up-left"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <nav class="navbar navbar-expand-lg pt-2 border border-end-0 border-start-0 border-secondary border-opacity-25 fixed-top mt-5">
+      <div class="container">
+        <a class="navbar-brand fw-bold" href="#"><img src="assets/imgs/logo.png" alt="Logo" class="ms-3">Future Tech</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNavbar" aria-controls="offcanvasNavbar" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasNavbar" aria-labelledby="offcanvasNavbarLabel">
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title fw-bold text-white" id="offcanvasNavbarLabel">القائمة</h5>
+            <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+          </div>
+          <div class="offcanvas-body">
+            <ul class="navbar-nav justify-content-center align-items-center flex-grow-1 pe-3">
+              <li class="nav-item">
+                <a class="nav-link active" href="#">الصفحة الرئيسية</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#">الأخبار</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#">البودكاست</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#">الموارد</a>
+              </li>
+            </ul>
+            <div class="icons d-flex justify-content-center align-items-center">
+              <a href="index.html" class="btn fs-5">EN</a>
+              <button type="button" class="btn sun rounded-circle " id="lightMode">
+                <i class="uil uil-sun fs-2"></i>
+              </button>
+              <button type="button" class="btn btn-contact">
+                <a href="contact-ar.html" target="_blank" rel="noopener noreferrer">
+                  تواصل معنا
+                </a>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </nav>    
+    <div class="container">
+      <div class="row justify-content-between border-bottom border-secondary border-opacity-25">
+        <div class="col-lg-7 hero-left">
+          <div class="hero-text py-5">
+            <span class="fs-6 pb-5">رحلتك إلى الغد تبدأ هنا</span>
+            <h1 class="display-4">اكتشف حدود <br/>الذكاء الاصطناعي</h1>
+            <p class="my-5 small">مرحباً بكم في قلب ابتكارات الذكاء الاصطناعي. تُعدّ "أخبار الذكاء الاصطناعي في المستقبل" جواز سفركم إلى عالمٍ تُفكّر فيه الآلات وتتعلّم وتُعيد تشكيل المستقبل. انضموا إلينا في هذه الرحلة الاستكشافية الرائدة إلى قلب الذكاء الاصطناعي.</p>
+          </div>
+          <ul class="d-flex flex-wrap justify-content-between mt-5 border-top border-secondary border-opacity-25">
+            <li class="fs-3 fw-semibold p-5 border-start border-secondary border-opacity-25">300<span>+</span>
+                <p>الموارد المتاحة</p>
+            </li>
+            <li class="fs-3 fw-semibold p-5 border-start border-secondary border-opacity-25">12K<span>+</span>
+              <p>إجمالي التنزيلات</p>
+            </li>
+            <li class="fs-3 fw-semibold p-5">10K<span>+</span>
+              <p>المستخدمون النشطون</p>
+            </li>
+          </ul>
+        </div>
+        <div class="col-lg-5">
+          <div class="hero-right d-flex flex-column justify-content-end border-end border-secondary border-opacity-25">
+            <img src="assets/imgs/AbstractDesign.png" alt="">
+            <div class="right-text p-5">
+              <ul class="d-flex my-5">
+                <li><img src="assets/imgs/Image.png" alt="person1"></li>
+                <li><img src="assets/imgs/Image(1).png" alt="person2"></li>
+                <li><img src="assets/imgs/Image(2).png" alt="person3"></li>
+                <li><img src="assets/imgs/Image(3).png" alt="person4"></li>
+              </ul>
+              <h2>استكشف أكثر من 1000 مصدر</h2>
+              <p class="my-3">أكثر من 1000 مقال حول الاتجاهات والاختراقات التكنولوجية الناشئة.</p>
+              <a href="#" class="btn">استكشف الموارد<i class="uil uil-arrow-up-left me-2"></i> </a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="row hero-bottom justify-content-between">
+        <div class="col-lg-4 col-md-6 border-start border-secondary border-opacity-25">
+          <div class="stat-card">
+            <img src="assets/imgs/Icon.png" alt="icon1">
+            <div class="d-flex justify-content-between my-2">
+              <div>
+                <h5>آخر أخبار التحديثات</h5>
+                <span>ابقَ على اطلاع دائم</span>
+              </div>
+              <a href="#" class="btn"><i class="uil uil-arrow-up-left"></i></a>
+            </div>
+            <p>يتم نشر أكثر من 1000 مقال شهرياً</p>
+          </div>
+        </div>
+        <div class="col-lg-4 col-md-6 border-start border-secondary border-opacity-25">
+          <div class="stat-card">
+            <img src="assets/imgs/Icon(1).png" alt="icon2">
+            <div class="d-flex justify-content-between my-2">
+              <div>
+                <h5>مساهمون خبراء</h5>
+                <span>رؤى موثوقة</span>
+              </div>
+              <a href="#" class="btn"><i class="uil uil-arrow-up-left"></i></a>
+            </div>             
+            <p>يضم فريقنا أكثر من 50 خبيرًا مرموقًا في مجال الذكاء الاصطناعي</p>
+          </div>
+        </div>
+        <div class="col-lg-4 col-md-6">
+          <div class="stat-card ">
+            <img src="assets/imgs/Icon(2).png" alt="icon3">
+            <div class="d-flex justify-content-between my-2">
+              <div>
+                <h5>قاعدة قراء عالمية</h5>
+                <span>تأثير عالمي</span>
+              </div>
+              <a href="#" class="btn"><i class="uil uil-arrow-up-left"></i></a>
+            </div>             
+            <p>2 مليون قارئ شهريًا</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+  <main>
+    <section class="section1 py-5 border-bottom border-secondary border-opacity-25">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-12 section1-title">
+            <span class="badge">أطلق العنان لقوة</span>
+            <h2 class="py-3">ميزات FutureTech </h2>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="section2 border-bottom border-secondary border-opacity-25">
+      <div class="container">
+        <div class="row  border-bottom border-secondary border-opacity-25">
+          <div class="col-lg-5 pt-5 pe-4">
+            <div class="left">
+              <img class="my-4" src="assets/imgs/Icon(3).png" alt="icon3">
+              <h3>مدونة التكنولوجيا المستقبلية</h3>
+              <p class="small">ابقَ على اطلاع دائم من خلال قسم مدونتنا المخصص لتكنولوجيا المستقبل.</p>
+            </div>
+          </div>
+          <div class="col-lg-7 py-5 border-end border-secondary border-opacity-25">
+            <div class="right row justify-content-evenly">
+              <div class="card col-md-5 my-2">
+                <div class="card-body">
+                  <h5>الكمية</h5>
+                  <p>أكثر من 1000 مقال حول أحدث التوجهات والاكتشافات التقنية الناشئة.</p>
+                </div>
+              </div>
+              <div class="card col-md-5 my-2">
+                <div class="card-body">
+                  <h5>التنوع</h5>
+                  <p>تغطي المقالات مجالاتٍ مثل الذكاء الاصطناعي، والروبوتات، والتكنولوجيا الحيوية، وغيرها.</p>
+                </div>
+              </div>
+              <div class="card col-md-5 my-3">
+                <div class="card-body">
+                  <h5>التكرار</h5>
+                  <p>محتوى جديد يُضاف يوميًا لإبقائك على اطلاع دائم.</p>
+                </div>
+              </div>
+              <div class="card col-md-5 my-3">
+                <div class="card-body">
+                  <h5>موثوقية</h5>
+                  <p>يكتبه فريقنا من خبراء التقنية والمتخصصين في هذا المجال.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="row">
+          <div class="col-lg-5 pt-5 pe-4">
+            <div class="left">
+              <img class="my-4" src="assets/imgs/Icon(4).png" alt="icon3">
+              <h3>مدونات رؤى بحثية</h3>
+              <p class="small">تعمّق في مفاهيم التكنولوجيا المستقبلية من خلال قسم الأبحاث لدينا.</p>
+            </div>
+          </div>
+          <div class="col-lg-7 py-5 border-end border-secondary border-opacity-25">
+            <div class="right row justify-content-evenly">
+              <div class="card col-md-5 my-2">
+                <div class="card-body">
+                  <h5>عمق المحتوى</h5>
+                  <p>أكثر من 500 مقال بحثي لفهم معمق.</p>
+                </div>
+              </div>
+              <div class="card col-md-5 my-2">
+                <div class="card-body">
+                  <h5>رسوم توضيحية</h5>
+                  <p>وسائل بصرية ورسوم بيانية لتعزيز الفهم.</p>
+                </div>
+              </div>
+              <div class="card col-md-5 my-3">
+                <div class="card-body">
+                  <h5>الاتجاهات</h5>
+                  <p>استكشف الاتجاهات الناشئة في أبحاث التكنولوجيا المستقبلية.</p>
+                </div>
+              </div>
+              <div class="card col-md-5 my-3">
+                <div class="card-body">
+                  <h5>المساهمون</h5>
+                  <p>مساهمات من باحثي التكنولوجيا والأكاديميين.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="section3 p-5 border-bottom border-secondary border-opacity-25">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-6 section1-title">
+            <span class="badge p-2">بوابتك إلى معلومات معمقة</span>
+            <h2 class="my-3">اكتشف معارف قيّمة من خلال موارد FutureTech</h2>
+          </div>
+          <div class="col-lg-4 d-flex justify-content-end align-items-center">
+            <a href="#" class="btn">عرض جميع الموارد <i class="uil uil-arrow-up-left"></i> </a>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="section4 border-bottom border-secondary border-opacity-25"> 
+      <div class="container">
+        <div class="row border-bottom border-secondary border-opacity-25">
+          <div class="col-lg-5 pt-5 border-start border-secondary border-opacity-25">
+            <div class="left">
+              <img src="assets/imgs/Icon(5).png" alt="icon5" class="my-3">
+              <h3>الكتب الإلكترونية</h3>
+              <p class="my-3">استكشف مجموعتنا من الكتب الإلكترونية التي تغطي طيفًا واسعًا من مواضيع التكنولوجيا المستقبلية</p>
+              <div class="my-3 ms-5">
+                <a href="#" class="btn w-100">حمل الكتب الإلكترونية الآن <i class="uil uil-arrow-up-left"></i> </a>
+              </div>
+              <div class="section4-bottom-left w-75 py-4">
+                <div class=" d-flex align-items-center justify-content-between px-4">
+                  <div class="d-flex flex-column align-items-center">
+                    <p>تم التنزيل بواسطة</p>
+                    <h5 class="text-white">10k + مستخدم</h5>
+                  </div>
+                  <ul class="d-flex my-2">
+                    <li><img src="assets/imgs/Image.png" alt="person1"></li>
+                    <li><img src="assets/imgs/Image(1).png" alt="person2"></li>
+                    <li><img src="assets/imgs/Image(2).png" alt="person3"></li>
+                    <li><img src="assets/imgs/Image(3).png" alt="person4"></li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-7 py-5 px-5">
+            <div class="right row">
+              <div>
+                <div class="col-lg-12 d-flex justify-content-center align-items-center ">
+                  <div class="row mt-2">
+                    <div class="col-md-4">
+                      <h4>تنوع المواضيع</h4>
+                    </div>
+                    <div class="col-md-8">
+                      <p class="small">تشمل المواضيع... الذكاء الاصطناعي في التعليم (25٪)، والطاقة المتجددة (20٪)، والرعاية الصحية (15٪)، واستكشاف الفضاء (25٪)، والتكنولوجيا الحيوية (15٪).</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-lg-12 col-md-5 my-2">
+                <div>
+                  <img src="assets/imgs/Image(5).png" alt="">
+                </div>
+              </div>
+              <div class="col-lg-12">
+                <div class="row d-flex justify-content-between align-items-center">
+                  <div class="custom-card col-lg-4 p-3  my-2">
+                    <div class="card-body  pt-3">
+                      <h5 class="small">إجمالي الكتب الإلكترونية</h5>
+                      <p>أكثر من 100 كتاب إلكتروني</p>
+                    </div>
+                  </div>
+                  <div class="custom-card col-lg-7 p-3  my-2 d-flex justify-content-between align-items-center">
+                    <div class="card-body pe-2 pt-3 d-flex flex-column">
+                      <h5 class="small">صيغ التحميل</h5>
+                      <p>صيغة PDF متاحة للتحميل.</p>
+                    </div>
+                    <div>
+                      <a href="#" class="btn">معاينة <i class="uil uil-eye"></i></a>
+                    </div>
+                  </div>
+                  <div class="custom-card col-lg-12 p-3  my-2 ">
+                    <div class="card-body ps-2">
+                      <h5 class="small pt-3">متوسط ​​خبرة المؤلف</h5>
+                      <p>الكتب الإلكترونية من تأليف خبراء مرموقين بمتوسط ​​خبرة 15 عامًا</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="row">
+          <div class="col-lg-5 border-start border-secondary border-opacity-25">
+            <div class="left">
+              <img src="assets/imgs/Icon(6).png" alt="icon6" class="my-3">
+              <h3>المستندات تقنية</h3>
+              <p class="my-3">اطلع على تقارير وتحليلات شاملة من خلال مجموعتنا من المستندات التقنية.</p>
+              <div class="my-3 ms-5">
+                <a href="#" class="btn w-100">حمل المستندات التقنية الآن <i class="uil uil-arrow-up-left"></i> </a>
+              </div>
+              <div class="section4-bottom-left w-75 py-4">
+                <div class=" d-flex align-items-center justify-content-between px-4">
+                  <div class="d-flex flex-column align-items-center">
+                    <p>تم التنزيل بواسطة</p>
+                    <h5 class="text-white">10k + مستخدم</h5>
+                  </div>
+                  <ul class="d-flex my-2">
+                    <li><img src="assets/imgs/Image.png" alt="person1"></li>
+                    <li><img src="assets/imgs/Image(1).png" alt="person2"></li>
+                    <li><img src="assets/imgs/Image(2).png" alt="person3"></li>
+                    <li><img src="assets/imgs/Image(3).png" alt="person4"></li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-7 py-5 px-5">
+            <div class="right row">
+              <div>
+                <div class="col-lg-12 d-flex justify-content-center align-items-center ">
+                  <div class="row mt-2">
+                    <div class="col-md-4 ">
+                      <h4>تغطية المواضيع</h4>
+                    </div>
+                    <div class="col-md-8">
+                      <p class="small">تغطي المستندات التقنية الحوسبة الكمومية (20٪)، وأخلاقيات الذكاء الاصطناعي (15٪)، وآفاق التعدين الفضائي (20٪)، والذكاء الاصطناعي في الرعاية الصحية (15٪)، واستراتيجيات الطاقة المتجددة (30٪).</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-lg-12 col-md-5 my-2">
+                <div>
+                  <img src="assets/imgs/Image(6).png" alt="image6">
+                </div>
+              </div>
+              <div class="col-lg-12">
+                <div class="row justify-content-between">
+                  <div class="custom-card col-lg-4 col-md-5 my-2">
+                    <div class="card-body ps-2 pt-3">
+                      <h5 class="small">إجمالي المستندات التقنية</h5>
+                      <p>أكثر من 50 مستند تقني</p>
+                    </div>
+                  </div>
+                  <div class="custom-card col-lg-7 col-md-5 my-2 d-flex justify-content-between align-items-center">
+                    <div class="card-body ps-2 pt-3 d-flex flex-column">
+                      <h5 class="small">صيغ التحميل</h5>
+                      <p>صيغة PDF للوصول.</p>
+                    </div>
+                    <div>
+                      <a href="#" class="btn">معاينة <i class="uil uil-eye"></i></a>
+                    </div>
+                  </div>
+                  <div class="custom-card col-lg-12 col-md-5 my-2">
+                    <div class="card-body ps-2 pt-3">
+                      <h5 class="small">متوسط ​​خبرة المؤلف</h5>
+                      <p>يُعدّ خبراء المستندات التقنية متخصصون في المجال، بمتوسط ​​خبرة ٢٠ عامًا.</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="section5 p-5 border-bottom border-secondary border-opacity-25">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-6 section1-title">
+            <span class="badge p-2">ماذا يقول قراؤنا؟</span>
+            <h2 class="my-3">كلمات حقيقية من قراء حقيقيين</h2>
+          </div>
+          <div class="col-lg-4 d-flex justify-content-end align-items-center">
+            <a href="#" class="btn">اطلع على جميع آراء العملاء <i class="uil uil-arrow-up-left"></i> </a>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="section6 border-bottom border-secondary border-opacity-25">
+      <div class="container">
+        <div class="row border-bottom border-secondary border-opacity-25">
+          <div class="col-lg-12">
+            <div class="row g-4">
+              <div class="col-12 col-md-4 border-start border-secondary border-opacity-25 py-5">
+                <div class="card-profile-head d-flex align-items-center justify-content-center">
+                  <img src="assets/imgs/Profile.png" alt="profile1" class=" mx-3">
+                  <div class="profile-text">
+                    <h6 class="fw-bold mb-1">سارة تومسون</h6>
+                    <p class="small mb-0">سان فرانسيسكو، الولايات المتحدة الأمريكية</p>
+                  </div>
+                </div>
+                <div class="card-profile-body d-flex align-items-center text-center p-4 mt-4">
+                  <p class=" mb-0">لقد أحدثت الكتب الإلكترونية حول الذكاء الاصطناعي في التعليم نقلة نوعية في بحثي. فهي تقدم رؤى معمقة ودراسات حالة لا تقدر بثمن للبقاء على اطلاع دائم.</p>
+                  <ul class="stars d-flex">
+                  <li><i class="fas fa-star"></i></li>
+                  <li><i class="fas fa-star"></i></li>
+                  <li><i class="fas fa-star"></i></li>
+                  <li><i class="fas fa-star"></i></li>
+                  <li><i class="fas fa-star"></i></li>
+                  </ul>
+                </div>
+              </div>
+              <div class="col-12 col-md-4 border-start border-secondary border-opacity-25 py-5">
+                <div class="card-profile-head d-flex align-items-center justify-content-center">
+                  <img src="assets/imgs/Profile(1).png" alt="profile2" class=" mx-3">
+                  <div class="profile-text">
+                    <h6 class="fw-bold mb-1">راج باتيل</h6>
+                    <p class="small mb-0">مومباي، الهند</p>
+                  </div>
+                </div>
+                <div class="card-profile-body d-flex align-items-center text-center p-4 mt-4">
+                  <p class=" mb-0"> أثرت الأوراق البحثية المتعلقة باستراتيجيات الطاقة المتجددة كثيراً على عملي. فهي تقدم بيانات وتحليلات مفصلة، ​​مما يساعدني على اتخاذ قرارات مدروسة.</p>
+                  <ul class="stars d-flex">
+                  <li><i class="fas fa-star"></i></li>
+                  <li><i class="fas fa-star"></i></li>
+                  <li><i class="fas fa-star"></i></li>
+                  <li><i class="fas fa-star"></i></li>
+                  <li><i class="fas fa-star"></i></li>
+                  </ul>
+                </div>
+              </div>
+              <div class="col-12 col-md-4 py-5">
+                <div class="card-profile-head d-flex align-items-center justify-content-center">
+                  <img src="assets/imgs/Profile(2).png" alt="profile3" class=" mx-3">
+                  <div class="profile-text">
+                    <h6 class="fw-bold mb-1">إميلي آدامز</h6>
+                    <p class="small mb-0">لندن، المملكة المتحدة</p>
+                  </div>
+                </div>
+                <div class="card-profile-body d-flex align-items-center text-center p-4 mt-4">
+                  <p class=" mb-0">تُعدّ تقارير الذكاء الاصطناعي في مجال الرعاية الصحية مصدرًا أساسيًا لمستشفانا. فهي تُسلّط الضوء على أحدث الابتكارات وأفضل الممارسات، مما يُحسّن رعاية المرضى.</p>
+                  <ul class="stars d-flex">
+                  <li><i class="fas fa-star"></i></li>
+                  <li><i class="fas fa-star"></i></li>
+                  <li><i class="fas fa-star"></i></li>
+                  <li><i class="fas fa-star"></i></li>
+                  <li><i class="fas fa-star"></i></li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="row">
+          <div class="col-lg-12">
+            <div class="row g-4">
+              <div class="col-12 col-md-4 border-start border-secondary border-opacity-25 py-5">
+                <div class="card-profile-head d-flex align-items-center justify-content-center">
+                  <img src="assets/imgs/Profile(5).png" alt="profile4" class=" mx-3">
+                  <div class="profile-text">
+                    <h6 class="fw-bold mb-1">آلان جاكسون</h6>
+                    <p class="small mb-0">هيوستن، الولايات المتحدة الأمريكية</p>
+                  </div>
+                </div>
+                <div class="card-profile-body d-flex align-items-center text-center p-4 mt-4">
+                  <p class=" mb-0">لقد أشعلت التقارير المتعلقة بآفاق التعدين الفضائي شغفي باستكشاف الفضاء. فهي تقدم نظرة شاملة لما يكمن وراء الأرض.</p>
+                  <ul class="stars d-flex">
+                  <li><i class="fas fa-star"></i></li>
+                  <li><i class="fas fa-star"></i></li>
+                  <li><i class="fas fa-star"></i></li>
+                  <li><i class="fas fa-star"></i></li>
+                  <li><i class="fas fa-star"></i></li>
+                  </ul>
+                </div>
+              </div>
+              <div class="col-12 col-md-4 border-start border-secondary border-opacity-25 py-5">
+                <div class="card-profile-head d-flex align-items-center justify-content-center">
+                  <img src="assets/imgs/Profile(3).png" alt="profile5" class="mx-3">
+                  <div class="profile-text">
+                    <h6 class="fw-bold mb-1">جيسيكا ميلر</h6>
+                    <p class="small mb-0">بوسطن، الولايات المتحدة الأمريكية</p>
+                  </div>
+                </div>
+                <div class="card-profile-body d-flex align-items-center text-center p-4 mt-4">
+                  <p class=" mb-0">كانت الأبحاث المنشورة حول الاكتشافات الجينية مصدرًا ثريًا بالمعلومات، وقد ساهمت في توجيه مسار بحثي في ​​هذا المجال.</p>
+                  <ul class="stars d-flex">
+                  <li><i class="fas fa-star"></i></li>
+                  <li><i class="fas fa-star"></i></li>
+                  <li><i class="fas fa-star"></i></li>
+                  <li><i class="fas fa-star"></i></li>
+                  <li><i class="fas fa-star"></i></li>
+                  </ul>
+                </div>
+              </div>
+              <div class="col-12 col-md-4 py-5">
+                <div class="card-profile-head d-flex align-items-center justify-content-center">
+                  <img src="assets/imgs/Profile(4).png" alt="profile6" class="mx-3">
+                  <div class="profile-text">
+                    <h6 class="fw-bold mb-1">دييغو لوبيز</h6>
+                    <p class="small mb-0">برشلونة، إسبانيا</p>
+                  </div>
+                </div>
+                <div class="card-profile-body d-flex align-items-center text-center p-4 mt-4">
+                  <p class=" mb-0">لقد منحتني الكتب الإلكترونية حول استراتيجيات الطاقة المتجددة الرؤى التي احتجت إليها لتوجيه شركتنا الناشئة نحو الاستدامة.</p>
+                  <ul class="stars d-flex">
+                  <li><i class="fas fa-star"></i></li>
+                  <li><i class="fas fa-star"></i></li>
+                  <li><i class="fas fa-star"></i></li>
+                  <li><i class="fas fa-star"></i></li>
+                  <li><i class="fas fa-star"></i></li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <section class="section7 p-5 border-bottom border-secondary border-opacity-25">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-2">
+            <img src="assets/imgs/logo.png" alt="logo">
+          </div>
+          <div class="col-lg-10 section1-title my-3">
+            <span class="badge p-2">تعلّم، تواصل، وابتكر</span>
+            <h2 class="py-3">كن جزءاً من ثورة التكنولوجيا المستقبلية</h2>
+            <p>انغمس في عالم تكنولوجيا المستقبل. استكشف مواردنا الشاملة، وتواصل مع زملائك من عشاق التكنولوجيا، وكن جزءًا من الابتكار في هذا القطاع. انضم إلى مجتمع حيوي من المفكرين ذوي الرؤية المستقبلية.</p>
+          </div>
+        </div>
+        <div class="row bottom">
+          <div class="col-lg-12">
+            <div class="cards row p-3">
+              <div class="col-12 col-md-6 col-lg-4 mb-3 mb-md-0">
+                <div class="card h-100 pt-2">
+                  <div class="d-flex justify-content-around">
+                    <h5 class="py-3 card-title">الوصول إلى الموارد</h5>
+                    <a href="#" class="btn"><i class="uil uil-arrow-up-left"></i></a>
+                  </div>
+                  <p class="card-body">يمكن للزوار الوصول إلى مجموعة واسعة من الموارد، بما في ذلك الكتب الإلكترونية والأوراق البيضاء والتقارير.</p>
+                </div>
+              </div>
+              <div class="col-12 col-md-6 col-lg-4 mb-3 mb-md-0">
+                <div class="card h-100 pt-2">
+                  <div class="d-flex justify-content-around">
+                    <h5 class="py-3 card-title">منتدى المجتمع</h5>
+                    <a href="#" class="btn"><i class="uil uil-arrow-up-left"></i></a>
+                  </div>
+                  <p class="card-body">انضم إلى منتدى مجتمعنا النشط لمناقشة اتجاهات الصناعة، وتبادل الأفكار، والتعاون مع الزملاء.</p>
+                </div>
+              </div>
+              <div class="col-12 col-md-6 col-lg-4">
+                <div class="card h-100 pt-2">
+                  <div class="d-flex justify-content-around ">
+                    <h5 class="py-3 card-title">فعاليات تقنية</h5>
+                    <a href="#" class="btn"><i class="uil uil-arrow-up-left"></i></a>
+                  </div>
+                  <p class="card-body">ابقَ على اطلاع دائم بآخر المستجدات في مجال التكنولوجيا، والندوات عبر الإنترنت، والمؤتمرات لتعزيز معرفتك.</p>
+                </div>                
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <div class="container pt-5">
+      <div class="row d-flex justify-content-around g-2 border-bottom border-secondary border-opacity-25 pb-5">
+        <ul class="col-lg-2 col-md-2 mt-3 ">
+          <h5 class="pb-3">الصفحة الرئيسية</h5>
+          <li class="py-2"><a href="#">الميزات</a></li>
+          <li class="py-2"><a href="#">المدونات</a></li>
+          <li class="py-2"><a href="#">الموارد <span class="badge badge-secondry">جديد</span></a></li>
+          <li class="py-2"><a href="#">آراء العملاء</a></li>
+          <li class="py-2"><a href="#">تواصل معنا</a></li>
+          <li class="py-2"><a href="#">النشرة الإخبارية</a></li>
+        </ul>
+        <ul class="col-lg-2 col-md-2 mt-3 ">
+          <h5 class="pb-3">الأخبار</h5>
+          <li class="py-2"><a href="#">القصص الرائجة</a></li>
+          <li class="py-2"><a href="#">مقاطع الفيديو المميزة</a></li>
+          <li class="py-2"><a href="#">تكنولوجيا</a></li>
+          <li class="py-2"><a href="#">صحة</a></li>
+          <li class="py-2"><a href="#">سياسة</a></li>
+          <li class="py-2"><a href="#">بيئة</a></li>
+        </ul>
+        <ul class="col-lg-2 col-md-2  mt-3 ">
+          <h5 class="pb-3">المدونات</h5>
+          <li class="py-2"><a href="#">الحوسبة الكمومية</a></li>
+          <li class="py-2"><a href="#">أخلاقيات الذكاء الاصطناعي</a></li>
+          <li class="py-2"><a href="#">استكشاف الفضاء</a></li>
+          <li class="py-2"><a href="#">التكنولوجيا الحيوية <span class="badge badge-secondry">جديد</span></a></li>
+          <li class="py-2"><a href="#">الطاقة المتجددة </a></li>
+          <li class="py-2"><a href="#">الاختراق البيولوجي</a></li>
+        </ul>
+        <ul class="col-lg-2 col-md-2  mt-3 ">
+          <h5 class="pb-3">البودكاست</h5>
+          <li class="py-2"><a href="#">ثورة الذكاء الاصطناعي</a></li>
+          <li class="py-2"><a href="#">ثورة الذكاء الاصطناعي <span class="badge badge-secondry">جديد</span></a></li>
+          <li class="py-2"><a href="#">تيك توك الذكاء الاصطناعي</a></li>
+          <li class="py-2"><a href="#">محادثات الذكاء الاصطناعي</a></li>
+        </ul>
+        <ul class="footer-links col-lg-2 col-md-2  mt-3">
+          <h5 class="pb-3">الموارد</h5>
+          <li class="py-2"><a href="#" class="btn">مستندات تقنية  <i class="uil uil-arrow-up-left"></i></a></li>
+          <li class="py-2"><a href="#" class="btn">كتب إلكترونية <i class="uil uil-arrow-up-left"></i></a></li>
+          <li class="py-2"><a href="#" class="btn">تقارير <i class="uil uil-arrow-up-left"></i></a></li>
+          <li class="py-2"><a href="#" class="btn">أوراق بحثية <i class="uil uil-arrow-up-left"></i> </a></li>
+        </ul>
+      </div>
+      <div class="row pt-3">
+        <div class="col-lg-12">
+          <div class="footer-foot d-flex justify-content-between align-items-start pt-2">
+            <ul class="d-flex justify-content-end gap-3">
+              <li><a href="#">الشروط والأحكام</a></li>
+              <li>|</li>
+              <li><a href="#">سياسة الخصوصية</a> </li>
+            </ul>
+            <ul class="social d-flex justify-content-between align-items-center">
+              <li><a href="http://x.com" target="_blank"><i class="uil uil-twitter fs-3 pe-3"></i></a></li>
+              <li><a href="http://facebook.com" target="_blank"><i class="uil uil-facebook-f fs-3 pe-3"></i></a></li>
+              <li><a href="http://instagram.com" target="_blank"><i class = "uil uil-instagram fs-3 pe-3"></i></a></li>
+            </ul>
+            <p class="copy">© 2024 FutureTech. جميع الحقوق محفوظة.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
